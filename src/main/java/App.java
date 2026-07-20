@@ -1,13 +1,12 @@
+// main Controller 
 
+import com.shop_orbit.admin.AdminMain;
 
-/**
- * Hello world!
- *
- */
 public class App 
 {
     public static void main( String[] args )
     {
-        System.out.println( "Hello World!" );
+      AdminMain am = new AdminMain ();
+     am.adminshow();
     }
 }

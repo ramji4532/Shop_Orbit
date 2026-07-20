@@ -1,0 +1,14 @@
+
+/*		| Class                          | Purpose                                                 |
+		| ------------------------------ | ------------------------------------------------------- |
+		| `Admin`                        | Stores admin details (ID, name, email, password, role). |
+		| `AdminService`                 | Contains business logic (login, manage users, etc.).    |
+		| `AdminController`              | Handles requests from the UI or API.                    |
+		| `AdminRepository` / `AdminDAO` | Performs database operations for admin data.            |
+		| `AuthenticationService`        | Handles login, logout, and password verification.       |
+		| `Role` (optional)              | Defines admin roles and permissions.                    |
+*/
+
+ DATA BASE CONNECTION
+ 
+ 
