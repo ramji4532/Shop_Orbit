@@ -1,0 +1,8 @@
+User Registration & Login
+ Product Management
+  Category Management
+   Shopping Cart
+    Order Management
+     Payment Management
+      Admin Dashboard
+       Order History 

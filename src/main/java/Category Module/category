@@ -1,0 +1,10 @@
+| Class                                   | Purpose                                                                                      |
+| --------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `Category`                              | Entity/model class that represents a category (e.g., `id`, `name`, `description`, `status`). |
+| `CategoryController`                    | Receives requests from the UI or API and forwards them to the service layer.                 |
+| `CategoryService`                       | Contains the business logic, such as validating category data and processing operations.     |
+| `CategoryRepository` (or `CategoryDAO`) | Handles database operations such as Create, Read, Update, and Delete (CRUD).                 |
+| `CategoryDTO` *(optional)*              | Transfers category data between layers without exposing the entity directly.                 |
+| `CategoryValidator` *(optional)*        | Validates inputs, such as checking that the category name is not empty or duplicated.        |
+
+DATABASE CONNECTION	
